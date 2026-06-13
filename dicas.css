@@ -1,0 +1,61 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background-image: url("Menino\ altar\ com\ incenso\ dourado.png"); /* coloque aqui o caminho da imagem */
+  background-size: cover;        /* faz a imagem cobrir toda a tela */
+  background-position: center;   /* centraliza a imagem */
+  background-repeat: no-repeat;  /* evita repetição */
+  background-attachment: fixed; /* efeito de fundo fixo */
+
+  color:#8b0000;
+  padding:40px;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  background: rgba(255, 255, 255, 0.85); /* opcional: fundo branco transparente para leitura */
+  padding:20px;
+  border-radius:10px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:48px;
+}
+
+.conteudo{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:40px;
+}
+
+.texto{
+  flex:1;
+}
+
+.texto h2{
+  margin-top:25px;
+  margin-bottom:10px;
+  color:#c0392b;
+}
+
+.texto ul{
+  padding-left:20px;
+}
+
+.texto li{
+  margin-bottom:8px;
+  line-height:1.6;
+}
+
+.imagem img{
+  width:350px;
+}

@@ -1,0 +1,13 @@
+usuario = input("Digite o usuário: ")
+senha = input("Digite a senha: ")
+
+if usuario == "admin":
+
+    if senha == "1234":
+        print("Login realizado")
+
+    else:
+        print("Senha inválida")
+
+else:
+    print("Usuário inválido")
